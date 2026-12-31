@@ -1,0 +1,21 @@
+*.iml
+.gradle/
+.kotlin/
+.idea/
+local.properties
+.DS_Store
+build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing keys and local signing configuration
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# Android Studio release exports
+/app/release/
+*.apk
+*.aab
